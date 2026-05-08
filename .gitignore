@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.env*.local
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+
+# Higgsfield intermediate captures (regenerable via prompts/*)
+wave1-probe/
+wave2-hero/
+wave4-video/
+
+# Remotion render output (regenerable via npm run remotion:render)
+public/portfolio/thumbnail.mp4
+public/portfolio/poster.jpg

@@ -1,0 +1,34 @@
+{
+  "name": "hudson-pen-works",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "remotion:studio": "remotion studio",
+    "remotion:render": "remotion render Thumbnail public/portfolio/thumbnail.mp4 --codec h264 --crf 18",
+    "remotion:still": "remotion still Thumbnail public/portfolio/poster.jpg --frame=60"
+  },
+  "dependencies": {
+    "@remotion/player": "^4.0.459",
+    "motion": "^12.38.0",
+    "next": "16.2.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "^4.0.459",
+    "@remotion/cli": "^4.0.459",
+    "@remotion/renderer": "^4.0.459",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "playwright": "^1.59.1",
+    "remotion": "^4.0.459",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.6.0"
+  }
+}
